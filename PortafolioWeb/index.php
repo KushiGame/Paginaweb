@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
   <title>Montse Cruz | UX/UI Designer</title>
+  <link rel="stylesheet" href="css/estilos.css">
   <meta name="description" content="Portafolio UX/UI de Montse Cruz. Diseño centrado en el usuario con background en TI y Helpdesk.">
-  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
