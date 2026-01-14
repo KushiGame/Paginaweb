@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta charset="UTF-8">
+
   <title>Montse Cruz | UX/UI Designer</title>
   <link rel="stylesheet" href="css/estilos.css">
   <meta name="description" content="Portafolio UX/UI de Montse Cruz. Diseño centrado en el usuario con background en TI y Helpdesk.">
@@ -12,25 +12,25 @@
 <body>
 
   <!-- HEADER / NAV -->
-  <header>
-    <nav class="navbar">
-      <h1 class="logo">Montse Cruz</h1>
-      <ul class="nav-links">
-        <li><a href="#home">Inicio</a></li>
-        <li><a href="#about">Sobre mí</a></li>
-        <li><a href="#projects">Proyectos</a></li>
-        <li><a href="#skills">Habilidades</a></li>
-        <li><a href="#contact">Contacto</a></li>
-      </ul>
+<header class="site-header">
+    <div class="container">
+      <h1 class="logo">Bienvenido al Sitio</h1>
+      <nav class="nav">
+      <a href="#home">Inicio</a>
+      <a href="#about">Sobre mí</a>
+      <a href="#projects">Proyectos</a>
+      <a href="#contact" class="cta">Contacto</a>
     </nav>
+    </div>
   </header>
 
   <!-- HERO -->
+   
   <section id="home" class="hero">
-    <h2>UX/UI Designer & Ingeniera en Informática</h2>
+    <h2>Diseñadora UX UI / Ingeniera en Informática</h2>
     <p>
-      Diseño experiencias digitales centradas en el usuario,
-      combinando UX, UI y experiencia en Helpdesk.
+      Soy ingeniera en informática y UX/UI Designer con experiencia
+      en Helpdesk y TI, lo que me permite diseñar soluciones alineadas.
     </p>
     <a href="#projects" class="btn-primary">Ver proyectos</a>
   </section>
@@ -52,7 +52,7 @@
     <article class="project-card">
       <h3>EcoRecicla / Eh!Recicla</h3>
       <p>App para fomentar el reciclaje mediante educación y recompensas.</p>
-      <a href="#">Ver caso de estudio</a>
+      <a href="https://www.behance.net/gallery/240295007/EhRecicla-Proyecto-EBAC">Ver caso de estudio</a>
     </article>
 
     <article class="project-card">
@@ -64,7 +64,7 @@
     <article class="project-card">
       <h3>Proyecto NESCAFÉ</h3>
       <p>Investigación UX enfocada en rutinas matutinas y experiencia del usuario.</p>
-      <a href="#">Ver caso de estudio</a>
+      <a href="https://www.behance.net/gallery/240301223/Nescafe-EBAC">Ver caso de estudio</a>
     </article>
 
   </section>
@@ -82,20 +82,54 @@
     </ul>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <h2>Contacto</h2>
-    <p>¿Quieres trabajar conmigo? Hablemos 👋</p>
-    <ul>
-      <li><a href="mailto:tuemail@email.com">Email</a></li>
-      <li><a href="#" target="_blank">LinkedIn</a></li>
-    </ul>
-  </section>
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contacto</h2>
+  <p>
+    ¿Buscas una UX/UI Designer con background en TI?
+    Me encantará colaborar contigo.
+  </p>
+
+  <a href="mailto:tucorreo@email.com" class="btn-primary">
+    Escríbeme
+  </a>
+</section>
+
 
   <!-- FOOTER -->
-  <footer>
-    <p>© 2025 Montse Cruz. Diseñado con 💜</p>
-  </footer>
+  <footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- Marca -->
+    <div class="footer-brand">
+      <h3>Montse Cruz</h3>
+      <p>UX/UI Designer · Background en TI</p>
+    </div>
+
+    <!-- Navegación -->
+    <nav class="footer-nav">
+      <a href="#home">Inicio</a>
+      <a href="#about">Sobre mí</a>
+      <a href="#projects">Proyectos</a>
+      <a href="montsecruzm@hotmail.com">Contacto</a>
+    </nav>
+
+    <!-- Redes -->
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/montserrat-cruz-ux-ui/" aria-label="LinkedIn">LinkedIn</a>
+      <a href="https://www.behance.net/montserratcruz9" aria-label="Behance">Behance</a>
+      <a href="#" aria-label="GitHub">GitHub</a>
+    </div>
+
+  </div>
+
+  
+
+  <!-- Copy -->
+  <div class="footer-copy">
+    <p>© 2025 Montse Cruz · Diseñado con 💜</p>
+  </div>
+</footer>
 
 </body>
 </html>
