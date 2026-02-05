@@ -1,0 +1,76 @@
+/* BODY */
+.auth-body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* CONTENEDOR */
+
+.login-container {
+  background-color: #ffffff;
+  padding: 40px;
+  width: 100%;
+  max-width: 380px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* TEXTO */
+.login-container h2 {
+  color: #6a0dad;
+  margin-bottom: 10px;
+}
+
+.login-container p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* FORMULARIO */
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.login-form input {
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* BOTÓN */
+.login-form button {
+  background-color: #6a0dad;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-form button:hover {
+  background-color: #5a0cb5;
+}
+
+/* LINK */
+.form-link {
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.form-link a {
+  color: #6a0dad;
+  text-decoration: none;
+}
